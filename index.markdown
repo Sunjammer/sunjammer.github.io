@@ -1,14 +1,11 @@
 ---
 layout: home
-title: Andreas Kennedy Rønning
-tagline: URrhghhhhh.
-intro_title: Things
+title: AKR
+intro_title: We should all be happier
 ---
 
-I'm Andreas, a Norwegian software engineer and electronic musician. I've been making things with computers since the late 90s, and have accumulated a fairly eclectic collection of interests and competencies in the years since.
-
-Professionally I've worked on everything from graphics and animation tools to compilers, application frameworks and large enterprise systems for clients huge and tiny. Outside of work I spend a lot of time thinking about language, programming, games, music, media and computer culture. I'm concerned about it all.
-
-This is a place for some of my work, some of my writing, and things I think are worth preserving or sharing. I'm not sure yet. It's a place.
-
-Have a look around.
+<blockquote>
+    <p>if we were less completely obsessed by problems and somewhat more accessible to the esthetic and emotional appeal of our materials, and it is doubtful whether, in the end, the growth of biological science would be appreciably retarded.</p>
+    <p>It quite saddens me to think that when I cross the Styx, I may find myself among so many professional biologists, condemned to keep on trying to solve problems, and that Pluto, or whoever is in charge there now, may condemn me to sit forever trying to identify specimens from my own specific and generic diagnoses, while the amateur entomologists, who have not been damned professors, are permitted to roam at will among the fragrant asphodels of the Elysian meadows, netting gorgeous, ghostly butterflies until the end of time.</p>
+</blockquote>
+<p class="home-epigraph__attribution">— William Morton Wheeler</p>

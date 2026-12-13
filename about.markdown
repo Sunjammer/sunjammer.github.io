@@ -12,4 +12,4 @@ This is a place for some of my work, some of my writing, and things I think are 
 
 Have a look around.
 
-<p class="about-note">All views expressed are entirely my own and do not represent my employer or any other group I may be affiliated with, past, present, or future.</p>
+<p class="about-note">All views expressed are entirely my own and do not represent or reflect those of my employer or any other group I may be affiliated with, past, present, probably future.</p>

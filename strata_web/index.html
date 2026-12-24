@@ -4,10 +4,39 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="color-scheme" content="dark" />
-        <title>Blackheart Strata</title>
+        <title>Witchlight Strata</title>
         <link rel="icon" href="data:," />
         <link rel="stylesheet" href="main.css" />
-        <script type="module" src="main.js"></script>
     </head>
-    <body></body>
+    <body>
+        <main id="entry-error" hidden role="alert">
+            <h1>Strata could not start</h1>
+            <p>
+                The editor files may be out of date or unavailable. Reload to get a matching build.
+            </p>
+            <button type="button">Reload Strata</button>
+        </main>
+        <script>
+            document.addEventListener(
+                "error",
+                ({ target: entry }) => {
+                    if (entry.id !== "entry") return;
+                    const failure = document.getElementById("entry-error");
+                    failure.hidden = false;
+                    const reload = failure.querySelector("button");
+                    reload.onclick = async () => {
+                        reload.disabled = true;
+                        try {
+                            await fetch(entry.src, { cache: "reload" });
+                        } finally {
+                            location.reload();
+                        }
+                    };
+                    reload.focus();
+                },
+                true,
+            );
+        </script>
+        <script type="module" src="main.js" integrity="sha384-HQ/Qhia5fD4U0osxgmx6R2FDrEU6J/UY5nTYdFYs9tA0u8vAjRAFOIvVjl4RUF4P" id="entry"></script>
+    </body>
 </html>
